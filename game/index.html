@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Defender - 10 Levels Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1>🚀 SPACE DEFENDER 🚀</h1>
+            <div class="input-section">
+                <label for="player-name">Enter Your Name:</label>
+                <input type="text" id="player-name" maxlength="20" placeholder="Your Name">
+            </div>
+            <button id="start-btn" class="btn">START GAME</button>
+            <button id="view-leaderboard-btn" class="btn secondary">VIEW LEADERBOARD</button>
+            <div class="game-info">
+                <h3>Game Features:</h3>
+                <ul>
+                    <li>10 Challenging Levels</li>
+                    <li>Unique Enemy Types</li>
+                    <li>Epic Boss Battles (Levels 5 & 10)</li>
+                    <li>Global Leaderboard</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Leaderboard Screen -->
+        <div id="leaderboard-screen" class="screen">
+            <h1>🏆 LEADERBOARD 🏆</h1>
+            <div id="leaderboard-list"></div>
+            <button id="back-to-menu-btn" class="btn">BACK TO MENU</button>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen">
+            <div id="game-hud">
+                <div class="hud-item">Player: <span id="hud-player-name"></span></div>
+                <div class="hud-item">Level: <span id="hud-level">1</span></div>
+                <div class="hud-item">Score: <span id="hud-score">0</span></div>
+                <div class="hud-item">Lives: <span id="hud-lives">3</span></div>
+            </div>
+            <canvas id="game-canvas"></canvas>
+            <div id="level-info"></div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameover-screen" class="screen">
+            <h1>GAME OVER</h1>
+            <div id="final-stats">
+                <p>Player: <span id="final-player-name"></span></p>
+                <p>Final Score: <span id="final-score"></span></p>
+                <p>Level Reached: <span id="final-level"></span></p>
+            </div>
+            <button id="restart-btn" class="btn">PLAY AGAIN</button>
+            <button id="view-leaderboard-gameover-btn" class="btn secondary">VIEW LEADERBOARD</button>
+        </div>
+
+        <!-- Victory Screen -->
+        <div id="victory-screen" class="screen">
+            <h1>🎉 VICTORY! 🎉</h1>
+            <div id="victory-stats">
+                <p>Congratulations <span id="victory-player-name"></span>!</p>
+                <p>You completed all 10 levels!</p>
+                <p>Final Score: <span id="victory-score"></span></p>
+            </div>
+            <button id="play-again-btn" class="btn">PLAY AGAIN</button>
+            <button id="view-leaderboard-victory-btn" class="btn secondary">VIEW LEADERBOARD</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
