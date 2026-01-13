@@ -1,0 +1,156 @@
+:root {
+  --bg: #0b1020;
+  --panel: rgba(255, 255, 255, 0.06);
+  --text: #e9eefc;
+  --muted: rgba(233, 238, 252, 0.75);
+  --accent: #56f3c2;
+  --danger: #ff5a7a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    "Apple Color Emoji", "Segoe UI Emoji";
+  background: radial-gradient(1200px 700px at 50% 30%, #18234e 0%, var(--bg) 55%);
+  color: var(--text);
+}
+
+#ui-root {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1,
+h2 {
+  margin: 0 0 12px 0;
+}
+
+.sub {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+.screen {
+  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 18px;
+  backdrop-filter: blur(8px);
+}
+
+.hidden {
+  display: none;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.row label {
+  width: 90px;
+  color: var(--muted);
+}
+
+input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--text);
+  outline: none;
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--text);
+  cursor: pointer;
+}
+
+button.primary {
+  border-color: rgba(86, 243, 194, 0.6);
+  background: rgba(86, 243, 194, 0.15);
+}
+
+button:hover {
+  filter: brightness(1.08);
+}
+
+.buttons {
+  justify-content: flex-start;
+}
+
+.panel {
+  margin: 10px 0 16px 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.leaderboard {
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.22);
+  padding: 12px;
+}
+
+.lb-row {
+  display: grid;
+  grid-template-columns: 30px 1fr 90px 70px;
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.lb-row:last-child {
+  border-bottom: none;
+}
+
+.lb-head {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 12px 0;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.hud {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr auto;
+  gap: 10px;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.hud-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 13px;
+}
+

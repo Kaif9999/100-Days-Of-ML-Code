@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>10 Levels Arena</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="ui-root">
+      <div id="screen-start" class="screen">
+        <h1>10 Levels Arena</h1>
+        <p class="sub">Defeat enemies, clear 10 levels, beat the boss.</p>
+
+        <div class="row">
+          <label for="player-name">Your name</label>
+          <input id="player-name" maxlength="20" placeholder="Enter name" autocomplete="nickname" />
+        </div>
+
+        <div class="row buttons">
+          <button id="btn-start" class="primary">Start Game</button>
+          <button id="btn-how">How to play</button>
+        </div>
+
+        <div id="howto" class="panel hidden">
+          <ul>
+            <li>Move: WASD / Arrow keys</li>
+            <li>Shoot: Space</li>
+            <li>Dash: Shift (short cooldown)</li>
+            <li>Clear each level to advance</li>
+          </ul>
+        </div>
+
+        <h2>Leaderboard</h2>
+        <div id="leaderboard" class="leaderboard">Loading…</div>
+      </div>
+
+      <div id="screen-hud" class="screen hidden">
+        <div class="hud">
+          <div id="hud-name"></div>
+          <div id="hud-level"></div>
+          <div id="hud-score"></div>
+          <div id="hud-hp"></div>
+          <div class="hud-right">
+            <button id="btn-exit" title="Exit to menu">Exit</button>
+          </div>
+        </div>
+        <canvas id="game" width="960" height="540"></canvas>
+        <div class="hint">Tip: Aim with movement direction; space to shoot.</div>
+      </div>
+
+      <div id="screen-end" class="screen hidden">
+        <h1 id="end-title">Game Over</h1>
+        <p id="end-summary"></p>
+        <div class="row buttons">
+          <button id="btn-retry" class="primary">Play Again</button>
+          <button id="btn-menu">Back to Menu</button>
+        </div>
+        <h2>Leaderboard</h2>
+        <div id="leaderboard-end" class="leaderboard">Loading…</div>
+      </div>
+    </div>
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
+
